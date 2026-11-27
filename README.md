@@ -12,7 +12,7 @@ Backend: Python, REST APIs, Node.js
 
 Data & Automation: SQL, PostgreSQL, Pandas, n8n
 
-Tools & Cloud: Git, GitHub, Docker, Firebase, AWS
+Tools & Cloud: Git, GitHub, Docker, Firebase, Supabase, AWS
 
 ### What I'm interested in
 
