@@ -8,11 +8,11 @@ My background is primarily focused on Front-end Engineering, working with React,
 
 Frontend: React, Next.js, TypeScript, JavaScript, Tailwind CSS
 
-Backend: Python, REST APIs, Node.js
+Backend: Python, REST APIs, Node.js, Supabase, Firebase
 
 Data & Automation: SQL, PostgreSQL, Pandas, n8n
 
-Tools & Cloud: Git, GitHub, Docker, Firebase, Supabase, AWS
+Tools & Cloud: Git, GitHub, Docker, AWS
 
 ### What I'm interested in
 
