@@ -1,26 +1,38 @@
-## Hi, I'm Otacilio! 👋
+<div align="center">
 
-Software Developer with professional experience in building web applications, integrations, and automation solutions.
+![Otacilio Lima, Software Developer. Front-end, Data Engineering and AI.](assets/header.png)
 
-My background is primarily focused on Front-end Engineering, working with React, Next.js, JavaScript, and TypeScript. I'm currently expanding my expertise into Full-stack Development and Data Engineering.
+*Software Developer · 🌎 Lauro de Freitas, Brazil · Front-end, Data & AI*
 
-### Technologies & Tools
+`React` • `Next.js` • `TypeScript` • `JavaScript` • `Tailwind CSS`
 
-Frontend: React, Next.js, TypeScript, JavaScript, Tailwind CSS
+`Python` • `Node.js` • `SQL` • `PostgreSQL` • `Pandas` • `n8n` • `AWS` • `GCP` • `Docker`
 
-Backend: Python, REST APIs, Node.js, Supabase, Firebase
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/otacilio-dml)
+[![Portfolio](https://img.shields.io/badge/Portfolio-A98467?style=for-the-badge&logo=googlechrome&logoColor=white)](https://otaciliow-dev.vercel.app/)
 
-Data & Automation: SQL, PostgreSQL, Pandas, n8n
+</div>
 
-Tools & Cloud: Git, GitHub, Docker, AWS
+---
 
-### What I'm interested in
+### 🧠 About me
 
-- Building scalable and maintainable applications.
-- Backend development and system integrations.
-- Data pipelines, ETL processes, and automation.
-- Exploring AI-assisted software development.
+- 💻 Software Developer since 2022, with professional experience building web applications, integrations and automation solutions.
+- 🎯 Background primarily focused on Front-end Engineering, working with React, Next.js, JavaScript and TypeScript, and currently expanding into Full-stack Development and Data Engineering.
+- 🏢 Experience at:
+  - **Alpes.One**: 40+ responsive web applications.
+  - **Altus Equipamentos**: ETL pipelines and automations in Python, JavaScript and n8n.
+  - **Cresce Vendas**: Next.js, automated testing, QA and software quality.
+- 🤖 Interested in scalable and maintainable applications, backend development and system integrations, data pipelines, ETL processes and automation, and AI-assisted software development.
+- 🎓 Studying Systems Analysis and Development (ADS) at UniCesumar, expected December 2027.
+- 🌎 Open to remote roles across Brazil and hybrid roles in Salvador/BA and Rio de Janeiro/RJ.
 
-### Let's connect
+### 🛠️ Projects
 
-[LinkedIn](https://www.linkedin.com/in/otacilio-dml) · [Portfolio](https://otaciliow-dev.vercel.app)
+- [**bora-pro-baba-app**](https://github.com/otaciliow/bora-pro-baba-app): app to organize football matches among friends, with groups, invites, attendance confirmation, monthly fees and team draws. React, TanStack Start, TanStack Router and Supabase.
+
+<div align="center">
+
+*Leveling up in code, data and Azeroth.* ⚔️
+
+</div>
